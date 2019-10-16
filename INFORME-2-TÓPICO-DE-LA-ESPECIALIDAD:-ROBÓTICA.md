@@ -21,3 +21,6 @@ Un circuito divide la frecuencia entre dos hasta que se alcanzan intervalos de u
 # Procedimiento experimental
 
 ![encendido](https://user-images.githubusercontent.com/56276136/66928429-bd20ee00-f007-11e9-98cf-4e02a165d132.jpg)
+
+![apagado](https://user-images.githubusercontent.com/56276136/66928154-526fb280-f007-11e9-8112-628ff697e6f5.jpg)
+![código](https://user-images.githubusercontent.com/56276136/66928156-54397600-f007-11e9-8981-0fed592d3115.jpg)
