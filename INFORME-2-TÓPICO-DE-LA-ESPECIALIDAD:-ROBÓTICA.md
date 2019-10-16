@@ -20,4 +20,4 @@ Un circuito divide la frecuencia entre dos hasta que se alcanzan intervalos de u
 
 # Procedimiento experimental
 
-![Código programa](https://drive.google.com/drive/u/0/folders/1oaasgvRslTbp5dx50GKl-KOgZbYLIIlk)
+![encendido](https://user-images.githubusercontent.com/56276136/66928429-bd20ee00-f007-11e9-98cf-4e02a165d132.jpg)
